@@ -1,0 +1,5 @@
+let value1= prompt("what is the value 1?")
+value1=Number(value1)
+let value2= prompt("what is the value 2?")
+value2=Number(value2)
+alert(value1 + value2)

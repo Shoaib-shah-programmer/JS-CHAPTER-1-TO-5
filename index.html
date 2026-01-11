@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;            
+        }
+
+        body{
+            background-color:rgb(145, 148, 151);
+            /* color: white; */
+
+
+
+        }
+
+        .min{
+            text-align: center;
+            margin-top: 200px;
+        }
+
+        h1{
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div class="min">
+        <h1>DEVELOP BY SHOAIB SHAH</h1>
+        <h3>CHAPTER NO 1 TO 5 ASSIGNMENTS</h3>
+        <div id="result"></div>
+</div>
+   
+</body>
+
+<script>
+    let jsAssigment=[
+       { name: "chapter1", link:"chapter1/index.html"},
+       
+       { name: "chapter2", link:"chapter2/index.html"},
+       
+        { name: "chapter3", link:"chapter3/index.html"},
+       
+        { name: "chapter4", link:"chapter4/index.html"},
+       
+        { name: "chapter5", link:"chapter5/index.html"},
+       
+    ]
+
+    let container = document.getElementById("result");
+
+    jsAssigment.forEach(item => {
+            let a = document.createElement("a");
+            a.href = item.link;
+            a.innerText = item.name;
+            a.style.display = "block";
+            container.appendChild(a);
+        });
+</script>
+</html>
